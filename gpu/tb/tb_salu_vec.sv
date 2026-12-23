@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_salu_vec.sv -- SALU / branch / misc-sync-CSR unit vs functional-model vectors.
 //
 // Consumes the flat text produced by rtl/gpu/salu/vec/vec2txt_salu.py (stock

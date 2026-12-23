@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # the L2 / NoC / MMU unit testbenches in one run (the CI entry `l2noc` of .github/workflows/ci-rtl-heavy.yml;
 # Verilator by default -- the per-unit xsim scripts run_tb_l2.sh / run_tb_l2_p13b.sh / run_tb_noc.sh / run_tb_mmu.sh /
 # run_tb_lsu_noc_l2.sh stay the local reference).

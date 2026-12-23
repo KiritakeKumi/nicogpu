@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rsp_arb.sv -- unit test of the clk_l2 arbiters of the SP RM (ng_rsp_mmuarb, ng_rsp_oparb).
 // Two requesters with random think times and a resource with random accept / response latency.  Checks:
 //   * every response goes to the requester that owns the transaction (request carries the owner id + a sequence

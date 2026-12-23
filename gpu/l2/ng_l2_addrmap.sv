@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_l2_addrmap.sv -- L2 address interleave.  RTL port of the golden
 // definition (lines 17-53); keep line-for-line
 // aligned with it.  Testbench tb_l2_slice / tb_noc_l2map check this module

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_noc_ep.sv -- NoC endpoint adapter: converts the router credit
 // link to plain valid/ready streams for agents (L2 slice, TB drivers,
 // future LSU / CP / copy engine front-ends).

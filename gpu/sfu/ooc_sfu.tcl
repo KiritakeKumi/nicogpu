@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_sfu.tcl -- out-of-context synthesis for ng_sfu (SFU).
 #
 #   vivado -mode batch -source rtl/gpu/sfu/ooc_sfu.tcl -tclargs <work_dir> [NL] [NSL] [TOP]

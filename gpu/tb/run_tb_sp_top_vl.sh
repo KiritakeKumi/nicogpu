@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run_tb_sp_top.sh with Verilator 5 on this Windows host (the official
 # Windows package); on Linux/CI just use
 # `SIM=verilator rtl/gpu/tb/run_tb_sp_top.sh ...` with verilator on PATH.

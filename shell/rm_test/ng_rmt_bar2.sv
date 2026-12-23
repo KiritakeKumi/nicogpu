@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_bar2.sv -- SLR1 side of the BAR2 window.
 //
 // BAR2 offset [27:26] = channel n, [25:0] = offset in the 64 MiB slice

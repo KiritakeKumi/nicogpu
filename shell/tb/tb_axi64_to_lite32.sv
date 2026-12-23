@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_axi64_to_lite32.sv -- testbench for the AXI4-64 to AXI4-Lite-32 bridge.
 //
 // Cases:

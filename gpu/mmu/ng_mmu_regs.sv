@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_mmu_regs.sv -- MMU context / invalidate / fault-latch registers.
 //
 // BAR0 map (section 4):

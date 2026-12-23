@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rsp_fab.sv -- unit test of the SP fabric port memory side with real engines (the TB drives the
 // slot port of ng_rsp_fab_ts one request at a time, the multi-request test is tb_rsp_fab_n.sv).
 //

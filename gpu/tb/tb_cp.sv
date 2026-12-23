@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_cp.sv -- testbench for the CP subsystem (rtl/gpu/cp).
 //
 // DUT: ng_cp_top with the real CP firmware (fw/cp/src, built -DNGFW_BUS_HOOK)

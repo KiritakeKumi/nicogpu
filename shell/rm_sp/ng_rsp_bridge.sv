@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rsp_bridge.sv -- clock-domain bridges of the M1 SP RM: the SP (clk_ts) talks to the memory side of the
 // CP RM (clk_l2).  Constraints: rtl/shell/rm_sp/ng_rm_sp.xdc.
 //

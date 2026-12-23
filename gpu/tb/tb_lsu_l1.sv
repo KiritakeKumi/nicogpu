@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_lsu_l1.sv -- ng_l1d semantics: write-through, non-coherent, cpol policy, inv / wb.
 //
 // Behavioural fabric (byte-addressed associative array + the real L2 AMO ALU)

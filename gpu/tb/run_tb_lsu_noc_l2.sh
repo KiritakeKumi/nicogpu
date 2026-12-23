@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # L1D -> ng_lsu_noc_adapter -> NoC mesh -> 4 L2 slices -> DDR models
 # (tb_lsu_noc_l2), random + directed, shadow-memory reference.
 #   rtl/gpu/tb/run_tb_lsu_noc_l2.sh [work_dir] [vivado_bin_dir] ["seed ..."]

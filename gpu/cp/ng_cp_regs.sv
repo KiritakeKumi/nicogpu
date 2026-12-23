@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_regs.sv -- CP hardware register block.
 //
 // The BAR0 CP page (0x0100..0x01FF) plus IRQ_STATUS/IRQ_ENABLE, the

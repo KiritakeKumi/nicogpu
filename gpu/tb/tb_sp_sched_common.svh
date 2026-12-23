@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_common.svh -- shared harness for the SP-scheduler TBs.
 //
 // Included (not compiled standalone) by tb_sp_sched_*.sv.  Provides the

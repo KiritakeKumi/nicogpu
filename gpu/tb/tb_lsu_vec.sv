@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_lsu_vec.sv -- LSU + L1D + shared memory vs functional-model vectors.
 //
 // Consumes the flat text made by sim/lsu/vec2txt_lsu.py from the `arch_seq`

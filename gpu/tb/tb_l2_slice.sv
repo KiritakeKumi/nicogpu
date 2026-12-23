@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_l2_slice.sv -- L2 slice testbench: hit/miss/evict/dirty writeback,
 // per-op atomics, error cases, golden interleave mapping, and a multi-seed
 // random soak against a reference model.

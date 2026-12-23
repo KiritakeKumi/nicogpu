@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the L2 testbenches (AMO ALU vectors + slice cache) with xsim.
 #   rtl/gpu/tb/run_tb_l2.sh [vivado_bin_dir] [work_dir] [sv_seed]
 # Defaults: C:/AMDDesignTools/2026.1/Vivado/bin, build/tb_l2, seed 1.

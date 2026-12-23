@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_valu_fp_vec.sv -- f32 VALU (ng_valu EN_FP) vs functional-model vectors.
 // Derived from tb_valu_vec.sv; the vector text additionally carries MODE / fflags
 // (sim/sfu/vec2txt_sfu.py token stream): MODE is presented on iss_mode, the fflags the

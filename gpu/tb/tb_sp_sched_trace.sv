@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_trace.sv -- scenario-driven trace TB for ng_sp_sched.
 //
 // Runs one scenario produced by the model-side generator

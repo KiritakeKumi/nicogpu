@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_fp64_vec.sv -- FP64 (ng_fp64) vs functional-model vectors.
 //
 // Consumes the flat text produced by sim/sfu/vec2txt_sfu.py --unit fp64 from nicogpu-vec/0.1

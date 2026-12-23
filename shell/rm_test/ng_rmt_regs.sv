@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_regs.sv -- s_axil_ctrl register block of the test RM.
 //
 // 0x0000 ID, 0x0004 REV, 0x0008 CAPS=0, 0x0010 SCRATCH,

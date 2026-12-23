@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_basic.sv -- directed basics for ng_sp_sched:
 //   1. launch handshake, slot assignment (lowest free), warp_done events
 //   2. round-robin commit order over two warps of one workgroup

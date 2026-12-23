@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_lsu_kn.sv -- SP load/store unit with cross-instruction concurrency (LSU_K >= 2).
 //
 // Same instruction semantics, ports and statistics as ng_lsu (LSU_K = 1, one instruction in flight); front end /

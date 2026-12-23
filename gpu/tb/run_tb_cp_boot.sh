@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the CP boot loader unit test (ng_cp_boot) with xsim.
 #   rtl/gpu/tb/run_tb_cp_boot.sh [vivado_bin_dir] [work_dir] ["seed ..."]
 # Defaults: C:/AMDDesignTools/2026.1/Vivado/bin, $TMPDIR/ng_tb_cp_boot, seed 1.  Needs python (tools/ngcf).

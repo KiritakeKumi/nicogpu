@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_dfx_iso.sv -- directed test of the DFX isolation blocks (xsim / any SV simulator).
 //   iso_s: normal read, forced decouple in the middle of a read burst, local
 //          write answer, reconnect after idle.

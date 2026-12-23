@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_soak.sv -- randomized soak for ng_sp_sched.
 //
 // Each iteration builds a random forward-jump program (pc never moves back,

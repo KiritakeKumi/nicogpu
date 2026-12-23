@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_lsu.sv -- SP load/store unit core: decode, address generation,
 // lane coalescing, MMU client, shared-memory rounds, atomics, writeback.
 //

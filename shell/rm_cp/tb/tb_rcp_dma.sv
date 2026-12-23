@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // testbench for ng_rcp_dma (clk_l2 bulk COPY/FILL DMA engine) 2.2/2.3.
 //   rtl/shell/rm_cp/tb/run_tb_rcp_dma.sh [vivado_bin_dir] [work_dir] ["seed ..."]   expect NG_RCP_DMA_TB_PASS
 // Contents: AXI slave model (tb_axi_slv, used for host DW64 and C3 DW128), the top tb with MMU model, reference

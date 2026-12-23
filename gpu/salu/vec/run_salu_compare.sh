@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run_salu_compare.sh -- SALU/branch/misc unit (ng_salu) vs functional model, end to end.
 #
 # usage: rtl/gpu/salu/vec/run_salu_compare.sh <nicogpu_vecexport> <dump_salu_rand> [work_dir]

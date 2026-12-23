@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_clkgate.sv -- glitch-free clock gate.  Behavioral latch-based model
 // (ASIC: integrated clock-gating cell).  FPGA mapping: BUFGCE in the static
 // region; the RM never instantiates clock buffers (DFX_BOUNDARY.md).

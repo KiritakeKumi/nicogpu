@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_core.sv -- the multi-SP core (ng_core: NSP x ng_sp_top + work distributor + per-SP L1D -> NoC -> 4 L2
 // slices) against a functional-model dispatch bundle exported with the model running as ONE core of NSP SPs
 // (tools/dispatch_bundle/mk_core_bundles.sh, bundle_capture.cpp NG_BUNDLE_NUM_SP; format).

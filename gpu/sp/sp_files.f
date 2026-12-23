@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # SP (ng_sp_top) source list, packages first: noc_pkg ... sp_top.  Shared by the RM builds (syn/shell/build_rm.tcl rm_sp),
 # the Verilator / xsim testbench runners (rtl/shell/rm_sp/tb/run_tb_rm_sp.sh, rtl/gpu/tb/run_tb_sp_top.sh, run_tb_core.sh)
 # and the OOC syntheses (rtl/gpu/sp/ooc_sp_top.tcl, rtl/gpu/core/ooc_core.tcl).

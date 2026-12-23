@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the register-file testbench with Vivado xsim over seeds and lane
 # configurations.
 #   rtl/gpu/tb/run_tb_regfile.sh [vivado_bin_dir] [work_dir]

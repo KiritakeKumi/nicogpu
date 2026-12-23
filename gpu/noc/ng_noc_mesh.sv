@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_noc_mesh.sv -- NoC v1 mesh: GW x GH grid of ng_noc_router.
 // Node id = y * GW + x.  Endpoints (cores, L2 slices, CP, copy engine)
 // attach at every node through the same credit-based link contract the

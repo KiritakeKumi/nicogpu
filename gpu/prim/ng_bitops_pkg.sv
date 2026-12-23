@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_bitops_pkg.sv -- bit-manipulation helpers shared by the SP units (pure functions, no state).
 //
 //   clz32 / ctz32 / cpop32 / brev32 / bfm_mask   the model's int_semantics.cpp bit ops (SALU and VALU lanes): clz / ctz

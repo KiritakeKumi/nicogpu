@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # SALU / branch / misc-sync-CSR unit (ng_salu) vs functional-model vector comparison.
 #   rtl/gpu/tb/run_tb_salu.sh <vectors.txt> [work_dir] [regfile_src] [vivado_bin_dir]
 #

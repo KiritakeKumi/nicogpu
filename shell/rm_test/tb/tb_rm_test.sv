@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rm_test.sv -- unit testbench of the test RM (ng_gpu_rm, rm_kind 0x8001).
 //
 // DUT: rtl/shell/rm_test/*.sv (module ng_gpu_rm).  Models:

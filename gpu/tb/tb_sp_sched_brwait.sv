@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_brwait.sv -- a branch only parks its own warp (W_BRWAIT).
 //
 // WG0 (slot 0) runs  bnz u29 (not taken for warp 0) ; other; endpgm  and the fake

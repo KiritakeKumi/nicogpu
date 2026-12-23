@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // Placeholder DUT used ONLY to prove tb_rcp_dma compiles/elaborates when the real ng_rcp_dma.sv is absent.
 // Behaviour: every command completes immediately with err=1. Do not synthesize.
 module ng_rcp_dma #(parameter int FIFO_LOG2 = 9) (

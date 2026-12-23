@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_regfile.sv -- SP register file testbench.
 //
 // The reference is a behavioural copy of the functional model's register

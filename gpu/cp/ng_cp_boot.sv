@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_boot.sv -- CP boot loader: the hardware "boot ROM"  (steps 3-4).
 //
 // When CP_CTRL.CORE_RESET is released (run_i rises) the loader reads the NGCF image the kernel wrote to C3

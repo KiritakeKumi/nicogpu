@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_axmux.sv -- 2-master -> 1-slave AXI4 multiplexer for the ID-less RM-internal AXI (section 2.1).
 //
 // The RM-internal AXI carries no ID signals: every transaction is ID 0, so the slave returns R bursts and B

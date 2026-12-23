@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # SP top level (ng_sp_top + ng_wd + ng_sp_icache + units) against
 # dispatch bundles exported from the functional model (tools/dispatch_bundle).
 #

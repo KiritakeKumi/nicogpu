@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_board_top.sv -- XE310 board top for the P0-11 static shell.
 //
 // Everything device-specific lives here and in the ng_prim_* wrappers; the

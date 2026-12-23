@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_lsu_top_stub.sv -- OOC-synthesis stand-in for ng_lsu_top (same name, ports and parameters).
 // All inputs are folded into one registered parity bit (so combinational paths INTO the LSU in the
 // SP top are timed against a flop); every output comes straight from a register (paths OUT of the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_bar_router.sv -- XDMA m_axib (single AXI4 64-bit master, 32-bit bridge
 // address space) to the three shell BAR paths (P0-11).
 //

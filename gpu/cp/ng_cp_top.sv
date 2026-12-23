@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_top.sv -- CP subsystem: hardware register block + Ibex private
 // port + Copy engine + CPU socket.
 //

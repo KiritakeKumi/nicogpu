@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rsp_fab_n.sv -- unit test of the SP fabric port with several requests in flight.
 //
 // DUT chain (the wiring of ng_gpu_rm_sp.sv, two clocks): TB requester (clk_ts, the slot port) -> ng_rsp_fab_ts ->

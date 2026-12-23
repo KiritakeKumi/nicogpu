@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # P0-11: run the ng_axi_cc async clock-converter testbench with Vivado xsim.
 #   rtl/shell/tb/run_tb_axi_cc.sh [vivado_bin_dir] [work_dir]
 # Runs several width / depth / clock-ratio configs; expect one

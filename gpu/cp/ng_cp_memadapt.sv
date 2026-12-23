@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_memadapt.sv -- INTERFACE SKELETON (not integrated, not simulated):
 // adapter between the CP memory request port (ng_cp_pkg::mem_req_t, one
 // outstanding) and the MMU (ng_mmu client port) / NoC->L2 (ng_noc_ep agent

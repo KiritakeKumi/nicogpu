@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_salu.sv -- SP scalar/uniform execution unit: SALU + branch + sync/misc/CSR.
 //
 // Executes the 107 instructions of the ISA that run on the uniform side of an

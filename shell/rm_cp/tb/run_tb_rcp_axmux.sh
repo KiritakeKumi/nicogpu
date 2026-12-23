@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # unit test of ng_rcp_axmux (2 masters -> 1 ID-less AXI slave) with xsim.
 #   rtl/shell/rm_cp/tb/run_tb_rcp_axmux.sh [vivado_bin_dir] [work_dir] ["seed ..."]
 # Defaults: C:/AMDDesignTools/2026.1/Vivado/bin, $TMPDIR/ng_tb_rcp_axmux, seeds "1 2 3".

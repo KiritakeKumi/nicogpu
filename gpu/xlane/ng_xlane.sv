@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_xlane.sv -- SP cross-lane network, first cut.
 //
 // Executes the 37 xlane instructions of the ISA (shfl.idx/up/down/xor/rot and

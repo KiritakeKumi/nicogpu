@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # SFU instruction vectors vs functional-model comparison.
 #   rtl/gpu/tb/run_tb_sfu.sh <vectors.txt> [work_dir] [regfile_src] [vivado_bin_dir]
 #

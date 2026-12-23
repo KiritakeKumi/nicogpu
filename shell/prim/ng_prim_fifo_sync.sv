@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_fifo_sync.sv -- the small synchronous FIFO shared by the static shell (boundary trackers) and the
 // reconfigurable modules (rm_test / rm_cp / rm_sp).  Storage is a plain register array (LUTRAM / FFs on FPGA, no vendor
 // primitive); dout is the head entry, read combinationally (valid when !empty); push and pop may coincide.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_bar_router.sv -- directed + soak testbench for ng_bar_router (P0-11).
 //
 // Driver: a simple AXI4 master that pushes transactions into queues; slave

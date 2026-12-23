@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_shell_ctrl.sv -- static shell control block (BAR1 register file).
 //
 // Runs on clk_sh (the PCIe bridge AXI clock) so it stays reachable while the

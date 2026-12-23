@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_l2_slice.sv -- single L2 slice (URAM-structured, write-back /
 // write-allocate, set-associative, with the AMO ALU inline).
 //

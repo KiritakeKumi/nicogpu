@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_l2_maint.sv -- L2 cache maintenance (inv.l2 / wb.l2) on one slice.
 //   wb.l2: every dirty line reaches DDR, lines stay valid (no refill)
 //           become clean (no AW on later evict / on a repeated wb.l2);

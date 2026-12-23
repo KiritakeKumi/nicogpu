@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_core.sv -- "L configuration" core top level (simulation scope):
 // NSP x ng_sp_top (NL = 16 lanes) + work distributor + per-SP L1D -> NoC -> 4 L2 slices -> 4 AXI ports.
 //

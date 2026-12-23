@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_copy.sv -- Copy engine: COPY (linear, byte granular) and FILL
 // (32-bit pattern)
 //

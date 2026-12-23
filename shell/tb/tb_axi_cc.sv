@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_axi_cc.sv -- self-checking random testbench for ng_axi_cc (P0-11).
 //
 // Two unrelated clocks (periods in ps, jitter-free, non-integer ratio).  Every

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_cpbus.sv -- clk_ts side of the CP register bridge of the CP RM.
 //
 // Receives the request that ng_rcp_regs (clk_l2) holds stable behind a toggling `req`, performs it on the ng_cp_regs

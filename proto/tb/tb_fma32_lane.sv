@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_fma32_lane.sv -- vector test for fma32_lane (vectors from gen_fma_vectors.py)
 `timescale 1ns/1ps
 module tb_fma32_lane;

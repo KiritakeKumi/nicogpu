@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu_fp_lane.sv -- one f32 VALU lane: 7-stage pipeline.
 //
 // Every IEEE operation is evaluated as a single-rounding fused multiply-add

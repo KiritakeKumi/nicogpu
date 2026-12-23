@@ -40,4 +40,21 @@ Due to limited human resources, some parts of the design were completed with the
 
 ## License
 
-The RTL in this repository is released under the GPL-3.0-only license (see [LICENSE](LICENSE)). Other components: the kernel module and the firmware are released under GPL-2.0 ([nicogpu-module](https://github.com/KiritakeKumi/nicogpu-module), [nicogpu-firmware](https://github.com/KiritakeKumi/nicogpu-firmware)); the [nicogpu-mesa](https://github.com/KiritakeKumi/nicogpu-mesa) branch is released under the MIT license.
+Copyright (c) 2026 Kiritake Kumi.
+
+The RTL, testbenches, scripts and test vectors in `gpu/`, `shell/` and `proto/` are dual-licensed: `CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial`.
+
+- Open source: CERN Open Hardware Licence Version 2 - Strongly Reciprocal, see [LICENSE](LICENSE).
+- Commercial: conveying them, or products made from them, without meeting the CERN-OHL-S-2.0 obligations needs a separate written licence, see [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
+
+Source Location: https://github.com/KiritakeKumi/nicogpu
+
+Third-party components (for example lowRISC Ibex and AMD/Xilinx IP) keep their own licences. `shell/si/*.mem` is vendor tool output and is not covered by either option.
+
+Snapshots up to and including commit `bd2070f` were published under GPL-3.0-only and remain available under that licence.
+
+Other components:
+
+- [nicogpu-module](https://github.com/KiritakeKumi/nicogpu-module) (kernel module): `GPL-2.0-only`; shared headers and core helpers `GPL-2.0-only OR MIT`
+- [nicogpu-firmware](https://github.com/KiritakeKumi/nicogpu-firmware): `GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial`
+- [nicogpu-mesa](https://github.com/KiritakeKumi/nicogpu-mesa) (`nicogpu` branch): MIT

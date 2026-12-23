@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the SP-scheduler testbenches with Vivado xsim.
 #   rtl/gpu/tb/run_tb_sp_sched.sh [vivado_bin_dir] [work_dir] [test]
 #   test = basic | waitcnt | barrier | trap | soak | chain | brwait | trace | all (default all)

@@ -45,4 +45,21 @@ firmware：https://github.com/KiritakeKumi/nicogpu-firmware
 
 ## 许可证
 
-本仓库中的 RTL 以 GPL-3.0-only 发布（见 LICENSE 文件）。其余组件：内核模块与 firmware 以 GPL-2.0 发布（[nicogpu-module](https://github.com/KiritakeKumi/nicogpu-module)、[nicogpu-firmware](https://github.com/KiritakeKumi/nicogpu-firmware)）；[nicogpu-mesa](https://github.com/KiritakeKumi/nicogpu-mesa) 分支以 MIT 发布。
+Copyright (c) 2026 Kiritake Kumi.
+
+`gpu/`、`shell/`、`proto/` 中的 RTL、testbench、脚本和测试向量采用双许可：`CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial`。
+
+- 开源：CERN Open Hardware Licence Version 2 - Strongly Reciprocal，见 [LICENSE](LICENSE)。
+- 商业：如需在不履行 CERN-OHL-S-2.0 义务的情况下分发这些内容或由其制成的产品，需要另行取得书面许可，见 [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)。
+
+源码位置（Source Location）：https://github.com/KiritakeKumi/nicogpu
+
+第三方组件（例如 lowRISC Ibex、AMD/Xilinx IP）仍适用各自的许可证。`shell/si/*.mem` 是厂商工具的输出，不在上述两种许可的范围内。
+
+截至提交 `bd2070f`（含）的快照以 GPL-3.0-only 发布，仍可按该许可证使用。
+
+其余组件：
+
+- [nicogpu-module](https://github.com/KiritakeKumi/nicogpu-module)（内核模块）：`GPL-2.0-only`；共享头文件与 core 辅助代码为 `GPL-2.0-only OR MIT`
+- [nicogpu-firmware](https://github.com/KiritakeKumi/nicogpu-firmware)：`GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial`
+- [nicogpu-mesa](https://github.com/KiritakeKumi/nicogpu-mesa)（`nicogpu` 分支）：MIT

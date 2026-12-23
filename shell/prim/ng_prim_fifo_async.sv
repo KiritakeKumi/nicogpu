@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_fifo_async.sv -- dual-clock FIFO with Gray-coded pointers.
 // Behavioral model (FPGA: may map to XPM/LUTRAM in the static flow; ASIC: a
 // register-file FIFO).  DEPTH must be a power of two.

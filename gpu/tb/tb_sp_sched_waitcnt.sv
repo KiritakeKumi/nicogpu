@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_waitcnt.sv -- waitcnt blocking and recovery.
 // Async-op accounting is driven manually (cnt_inc/cnt_dec pulses on empty or
 // running slots -- the counters are per-slot storage, independent of warp

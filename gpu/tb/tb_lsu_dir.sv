@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_lsu_dir.sv -- directed LSU / coalescer / shared-memory / fault-precision tests.
 //
 // Hand-built M / UM / SYS format instruction words (no model vectors): checks

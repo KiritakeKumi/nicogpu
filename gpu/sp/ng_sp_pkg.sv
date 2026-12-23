@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_sp_pkg.sv -- shared constants of the SP top level and the work
 // distributor.  tentative as a whole.
 package ng_sp_pkg;

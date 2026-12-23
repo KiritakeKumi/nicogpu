@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_l2_amo_alu.sv -- directed vectors for the L2 atomic ALU.
 // Every op x {32,64} bit x sign/edge cases, checked against a reference
 // implementation of the semantics in (aligned

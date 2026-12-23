@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # tb_lib.sh -- shared helpers of the testbench runners (rtl/shell/tb/run_tb_*.sh, rtl/shell/rm_{cp,sp}/tb/run_tb_rm_*.sh,
 # rtl/gpu/tb/run_tb_{core,sp_top}.sh).  Source it, do not execute it:
 # . "$(dirname "$0")/tb_lib.sh"

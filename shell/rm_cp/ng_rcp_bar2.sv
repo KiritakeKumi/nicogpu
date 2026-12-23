@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_bar2.sv -- BAR2 adapter of the CP RM: C3 window, nothing else.
 //
 // BAR2 offset o (28 bits).  With C3_WIN_CTRL.ENABLE and window size S = 2^SIZE_LOG2, offsets

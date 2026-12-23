@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_regfile.tcl -- out-of-context synthesis of ng_sp_regfile in the ng_sp_top configuration
 # (NL=16, 16 warps, 1024 warp-registers, 4 banks, 64 uniforms, 5 vector read / 3 write ports,
 # 3 uniform read / 5 write ports).

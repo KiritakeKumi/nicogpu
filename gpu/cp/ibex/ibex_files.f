@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # Ibex (lowRISC v2.1.0, see third_party/README.md) file list for a
 # Verilator/xsim build.  $IBEX is the checkout, $SHIM the output of
 # gen_prim_shim.sh (expand with envsubst/sed).  Include dirs: $IBEX/rtl

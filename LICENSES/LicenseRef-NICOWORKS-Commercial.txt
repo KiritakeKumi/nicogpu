@@ -1,0 +1,9 @@
+LicenseRef-NICOWORKS-Commercial
+Copyright (c) 2026 Kiritake Kumi. All rights reserved.
+
+This file grants no rights. The identifier "LicenseRef-NICOWORKS-Commercial"
+refers to a separate written commercial licence agreement signed with the
+copyright holder. Without such an agreement, only the other licence named in
+the SPDX expression of a file is available to you.
+
+To request one, see LICENSE-COMMERCIAL.md or contact root@niconiconi.us.

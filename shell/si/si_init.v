@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 `timescale 1ns / 1ps
 
 // In-fabric SI5381 bring-up (ported verbatim from the board-verified

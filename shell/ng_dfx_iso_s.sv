@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_dfx_iso_s.sv -- static-side isolation for a port on which the RM is the
 // slave (s_axil_ctrl, s_axi_bar2).  DFX_BOUNDARY.md
 //

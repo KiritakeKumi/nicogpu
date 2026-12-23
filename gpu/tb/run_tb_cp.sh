@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the CP subsystem testbench (rtl/gpu/cp) with xsim.
 #   rtl/gpu/tb/run_tb_cp.sh [vivado_bin_dir] [work_dir] ["seed ..."] [model_seeds] [gen_cp_vectors exe] ["gen args, e.g. --only copy_fill"]
 # Defaults: C:/AMDDesignTools/2026.1/Vivado/bin, $TMPDIR/ng_tb_cp, TB seed 1, 20 random streams.

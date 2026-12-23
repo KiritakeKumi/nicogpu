@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rm_cp_common.svh -- testbench tasks shared by tb_rm_cp.sv and tb_rm_sp.sv (rtl/shell/rm_sp/tb), `include d inside
 // the testbench module after the DUT and the c3 / host slave models: the C1/C2/C4 monitor, check, the BAR0 (lw / lr /
 // cpw / cpr) and BAR2 (b2_write / b2_read) drivers, the C3 / host memory accessors, put_c3, wait_reg, the command ring

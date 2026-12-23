@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_chain.sv -- front-end throughput of ng_sp_sched.
 //
 // One warp runs a chain of N independent single-issue "OTHER" ops (the shape

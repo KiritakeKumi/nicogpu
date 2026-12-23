@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // dump_salu_rand.cpp -- randomised-operand vector exporter for the scalar/uniform
 // execution unit ng_salu: SALU + branch + sync/misc/CSR instructions.
 //

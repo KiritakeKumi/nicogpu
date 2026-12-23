@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_bar2ch.sv -- channel side of the BAR2 path.
 //
 // Each link item is one 64-bit BAR2 beat already translated to a channel

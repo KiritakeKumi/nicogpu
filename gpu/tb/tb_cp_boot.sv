@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_cp_boot.sv -- unit test of the CP boot loader ng_cp_boot (boot ROM).
 //   Vectors: tools/ngcf/gen_boot_cases.py cases_cur (+ params.txt: seed lat_max rdy_pct), see run_tb_cp_boot.sh.
 // Memory model: 64-bit words (C3), random ready and 1..LAT_MAX cycle latency, optional faulting qword.  Checks per

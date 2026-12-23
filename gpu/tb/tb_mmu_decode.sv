@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_mmu_decode.sv -- ng_mmu_pkg::decode_entry vs the ptegen.py
 // reference decoder (3124 vectors, all 15 rules at every applicable level).
 // Expect NG_MMU_DECODE_TB_PASS.  Vector file: "mmu_decode.hex" in the cwd.

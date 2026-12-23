@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu_fp.sv -- f32 execution engine of the VALU: NFL physical lanes sweep the
 // NL lanes of one register-file beat in NL/NFL groups.
 //

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_xlane_fsub.sv -- binary32 subtractor (a - b) for the derivative instructions
 // (fddx/fddy fine/coarse); split into two combinational halves with a
 // register between them in ng_xlane (the whole subtractor was one stage

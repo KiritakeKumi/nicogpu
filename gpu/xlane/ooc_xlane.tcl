@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_xlane.tcl -- out-of-context synthesis for ng_xlane (cross-lane unit).
 #
 # DEFERRED: not run (a long place-and-route occupied the machine while was

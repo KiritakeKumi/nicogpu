@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_sfu_fma.sv -- pipelined SFU arithmetic building blocks (M1b timing rework).
 //
 // Contains

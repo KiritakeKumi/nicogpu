@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_lsu_noc_adapter.sv -- L1D line-granular memory port -> NoC flits
 // -> L2 slices (and the uc bypass port), plus fan-out of the cache maintenance
 // operations.  Fulfils the interface proposal

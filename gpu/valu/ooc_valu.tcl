@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_valu.tcl -- out-of-context synthesis for ng_valu (integer VALU f32 subset).
 #
 #   vivado.bat -mode batch -source <abs>/rtl/gpu/valu/ooc_valu.tcl -tclargs <abs workdir> [NL] [EN_FP] [NFL] [TOP] [F16]

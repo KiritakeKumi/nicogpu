@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_ibex_wrap.sv -- socket for the real lowRISC Ibex core (RV32IMC small config).
 //
 // Replaces the DPI stub when `NG_CP_IBEX` is defined for ng_cp_top.  Ibex is

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_core_arb.sv -- ng_core arbiters (round robin, one transaction in flight per shared resource).
 //
 //   ng_core_mmuarb  N translation clients (the SPs' mmu_* ports) -> one ng_mmu client port.  The grant is held from

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_sp_sched.tcl -- out-of-context synthesis for ng_sp_sched.
 #
 # DEFERRED: not run while the P0-11 full-chip build holds the machine

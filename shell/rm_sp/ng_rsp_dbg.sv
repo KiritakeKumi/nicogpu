@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rsp_dbg.sv -- clk_ts half of the BAR0 debug page of the M1 SP RM: read-only registers
 // 0x0800..0x08BF,  0x0900..0x093F,  0x0940..0x095F,  0x0960..0x097F
 // 0x0980..0x09BF, read through the CP

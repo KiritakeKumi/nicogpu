@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_mmcm.sv -- system MMCM wrapper for the static shell (P0-11).
 //
 // Generates the three RM clocks from the 299.825 MHz SI5381 reference

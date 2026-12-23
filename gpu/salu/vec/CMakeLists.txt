@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # rtl/gpu/salu/vec/CMakeLists.txt -- builds the randomised-operand vector exporter
 # for the SALU/branch/misc unit (dump_salu_rand.cpp).  Like sim/valu it reuses the
 # model's own CMake via add_subdirectory (ISA table generated from)

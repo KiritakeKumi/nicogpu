@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # unit test of the SP RM arbiters (ng_rsp_mmuarb / ng_rsp_oparb), Verilator --timing.
 #   rtl/shell/rm_sp/tb/run_tb_rsp_arb.sh [work_dir]          Expect NG_RSP_ARB_TB_PASS.
 # Linux: verilator on PATH.  Windows (Git Bash): set VERILATOR_ROOT / PATH to the Windows Verilator package

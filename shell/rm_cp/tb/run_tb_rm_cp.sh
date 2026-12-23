@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # system test of the CP RM (rtl/shell/rm_cp) with the real Ibex firmware, Verilator --timing.
 #   rtl/shell/rm_cp/tb/run_tb_rm_cp.sh [work_dir]
 # Env: IBEX (checkout, default <repo>/third_party/ibex), RISCV (tool prefix, default riscv64-unknown-elf-),

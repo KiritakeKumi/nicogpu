@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_dma.sv -- host loop-back DMA engine of the test RM.
 //
 // Register word index (BAR0 0x8600 + 4*idx):

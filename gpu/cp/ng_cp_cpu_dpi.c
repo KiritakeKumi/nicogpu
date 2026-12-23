@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 /* ng_cp_cpu_dpi.c -- behavioural Ibex stand-in for simulation.
  *
  * The real CP firmware (fw/cp/src, built with -DNGFW_BUS_HOOK) runs here as a

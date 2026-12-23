@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_sp_top.tcl -- out-of-context synthesis of ng_sp_top (one SP), M1 configuration.
 #
 #   vivado.bat -mode batch -source <abs>/rtl/gpu/sp/ooc_sp_top.tcl -tclargs <abs workdir> [NL] [STUB]

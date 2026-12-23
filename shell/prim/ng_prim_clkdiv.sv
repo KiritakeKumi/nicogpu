@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_clkdiv.sv -- clock buffer with enable and integer divide (1 or 2),
 // phase aligned to its input.  FPGA mapping: BUFGCE_DIV when DIV > 1 or
 // DIV_BUF is set, otherwise BUFGCE (an MMCM can only feed 4 BUFGCE_DIVs in

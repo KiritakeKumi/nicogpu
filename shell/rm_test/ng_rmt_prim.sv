@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_prim.sv -- small building blocks of the test RM (rm_kind 0x8001).
 //
 //   ng_rmt_pipe  N chained skids (N = 0: wires); SLR-crossing pipeline

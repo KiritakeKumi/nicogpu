@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_fp64_fn_pkg.sv -- bit-exact FP64 helper functions of the FP64 unit.
 //
 // Pure functions mirroring the model's fp_util.h helpers and the SoftFloat

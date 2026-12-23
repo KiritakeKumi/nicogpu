@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_dmach.sv -- channel side of the DMA path.
 //
 // A block is 512 B.  Write: 64 link items (64-bit each, block address on every

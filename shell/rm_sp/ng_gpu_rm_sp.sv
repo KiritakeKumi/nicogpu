@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_gpu_rm_sp.sv -- M1 reconfigurable module (rm_kind 0x8003): the CP RM (rm_cp,: Ibex + boot loader
 // + copy engine + register block + GPU MMU) plus ONE shader processor (rtl/gpu/sp ng_sp_top + ng_wd + L0 I$, LSU,
 // register file, scheduler, VALU, SALU; SFU + XLANE instantiated, FP64 not: SP_EN_* below, published in CAPS[27:24]) behind the DFX boundary.

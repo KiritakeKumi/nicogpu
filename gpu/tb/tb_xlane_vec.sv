@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_xlane_vec.sv -- cross-lane unit vs functional-model vectors.
 //
 // Consumes the flat text produced by sim/xlane/vec2txt.py from nicogpu-vec/0.1

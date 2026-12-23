@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu_lane.sv -- combinational integer ALU of one VALU lane.
 //
 // Pure function of the (already routed) operands; semantics are those of

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu.sv -- SP vector ALU (VALU), first cut  + f32 subset.
 //
 // Executes the 150 integer-VALU instructions of the ISA (vector int, .vu/.vi/

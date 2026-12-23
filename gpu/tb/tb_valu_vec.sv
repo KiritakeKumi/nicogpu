@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_valu_vec.sv -- integer VALU vs functional-model vectors.
 //
 // Consumes the flat text produced by sim/valu/vec2txt.py from nicogpu-vec/0.1

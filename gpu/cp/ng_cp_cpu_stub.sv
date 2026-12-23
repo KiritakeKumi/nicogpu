@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_cpu_stub.sv -- behavioural stand-in for the Ibex core (simulation only).
 //
 // Drives the same data-port protocol Ibex would (req/gnt/rvalid, 32-bit,

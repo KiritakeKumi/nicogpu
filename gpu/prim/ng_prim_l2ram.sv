@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_l2ram.sv -- local primitive: simple-port synchronous RAM
 // one read port and one write port (read and write may target the same
 // address in the same cycle; the read returns the OLD content, i.e.

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 """Convert nicogpu-vec/0.1 JSONL into the flat hex text read by rtl/gpu/tb/tb_salu_vec.sv.
 
 Two producers are understood:

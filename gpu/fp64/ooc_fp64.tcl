@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_fp64.tcl -- out-of-context synthesis for ng_fp64 (FP64 unit).
 #
 # DEFERRED: not run (a long place-and-route regression occupied the machine while

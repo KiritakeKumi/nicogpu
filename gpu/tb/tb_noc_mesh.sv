@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_noc_mesh.sv -- NoC testbench: all-to-all random traffic on a 3x3
 // mesh with random receive-side backpressure (stall clocks), both virtual
 // channels (request and response classes) exercised simultaneously, payload

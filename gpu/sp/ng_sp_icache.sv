@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_sp_icache.sv -- SP L0 instruction cache (4 KiB set-associative default).
 //
 // LINES x 128 B lines in front of the scheduler's fetch port (ng_sp_sched if_*: one outstanding request,

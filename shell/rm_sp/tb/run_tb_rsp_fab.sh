@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # unit test of the SP fabric port memory side (line request -> AXI bursts / 64-bit operations) with the real
 # engines, the ng_rcp_axmux in front of their burst ports, a random burst master (DMA stand-in) and tb_rmt_slave.
 # the TB drives ng_rsp_fab_ts + ng_rsp_fab_l2 (one clock, one request at a time); the multi-request test

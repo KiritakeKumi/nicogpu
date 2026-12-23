@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_l2.tcl -- R7 out-of-context synthesis of one full-size L2 slice (ng_l2_slice, SETS = 1024, WAYS = 8, C1 port),
 # or of the NoC mesh (NG_TOP=ng_noc_mesh, 3 x 3).  Synthesis only.
 #

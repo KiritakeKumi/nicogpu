@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_sp_prim_rr_arb.sv -- N-input round-robin arbiter (SP scheduler local
 // primitive; self-contained so rtl/gpu does not depend on
 // rtl/shell/prim).  Grants at most one request per cycle; the pointer rotates

@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # LSU + L1D + shared memory vs functional-model vectors.
 #   rtl/gpu/tb/run_tb_lsu.sh <vectors.txt> [work_dir] [vivado_bin_dir]
 #

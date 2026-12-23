@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rmt_slave.sv -- behavioral AXI4 slave memory for the test RM TB.
 //
 // * sparse memory of full-width beats (unwritten beats read as 0)

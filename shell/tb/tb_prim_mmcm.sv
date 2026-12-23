@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_prim_mmcm.sv -- self-checking testbench for ng_prim_mmcm (behavioral
 // model) and ng_clk_meas (xsim / any SV simulator).  Checks:
 //   1. reset behavior: outputs stopped and locked low while rst is high,

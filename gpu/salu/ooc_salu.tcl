@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_salu.tcl -- out-of-context synthesis for ng_salu (SALU + branch + sync/misc/CSR unit).
 #
 # NOT RUN (simulation-only task; no Vivado was started).  Run later with:

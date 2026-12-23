@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rm_cp.sv -- system test of the CP RM (ng_gpu_rm of rm_cp) with the real Ibex firmware.
 //
 // The TB plays the kernel: window C3 via BAR0, NGCF image + ring into C3 through BAR2, FW_BASE/FW_SIZE, release

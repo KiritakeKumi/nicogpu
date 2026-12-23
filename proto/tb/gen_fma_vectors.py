@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 """Generate test vectors for fma32_lane: exact a*b+c rounded once (RNE) to binary32.
 Output: fma_vec.hex lines "aaaaaaaa bbbbbbbb cccccccc rrrrrrrr" (NaN -> 7fc00000)."""
 import random, struct, sys

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_noc_l2map.sv -- integration testbench: 3x2 NoC mesh connecting two
 // requestor agents to four L2 slices (slice 0/1 -> C1 halves, 512b AXI;
 // slice 2 -> C2 and slice 3 -> C4, 256b AXI), each with its own DDR memory

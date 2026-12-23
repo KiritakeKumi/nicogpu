@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ng_rm_sp.xdc -- constraints carried by the M1 SP RM, read by syn/shell/build_rm.tcl with `read_xdc -cells <RP>`
 # after the RM checkpoint is linked into the static (cell names are relative to ng_gpu_rm; with -cells every pattern
 # needs the leading `*` to match the hierarchical names below the RP cell).

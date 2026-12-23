@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_chan.sv -- one channel unit of the test RM (-).
 //
 // Placed next to its channel port (C1 SLR2, C2/C4 SLR0, C3 SLR1).  Talks to the

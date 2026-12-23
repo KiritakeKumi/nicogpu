@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # rtl/gpu/valu/vec/CMakeLists.txt -- model-side random-operand exporter for the f32 VALU RTL:
 #   dump_valu_fp   randomised-operand arch_insn vectors (same model path as the stock exporter)
 # Like tools/vecexport/dump it reuses the model's CMake via add_subdirectory and includes model

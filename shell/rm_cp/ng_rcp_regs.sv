@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_regs.sv -- s_axil_ctrl front end of the CP RM (rm_kind 0x8002) and of the M1 SP RM (rm_kind 0x8003).
 // Two parameters adapt it to the SP RM (rm_sp used a copy, ng_rsp_regs, before); the defaults are the CP RM:
 //   * CAPS (0x0008, rm_cp reads 0): the SP RM publishes cores=1, SP/core=1, warp 32, 16 VMIDs so the driver's GET_GPU_INFO

@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # SFU arithmetic blocks (fma / divsqrt / pack functions / lane) vs SoftFloat + model kernels.
 #   rtl/gpu/tb/run_tb_sfu_prim.sh <prim.txt> [work_dir] [vivado_bin_dir]
 #   prim.txt: made by sim/sfu dump_prim (build/sfu_dump: `dump_prim prim.txt --n N --seed S`)

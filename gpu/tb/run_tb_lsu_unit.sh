@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # unit / directed testbenches of the LSU block (xsim; no model vectors needed).
 #   rtl/gpu/tb/run_tb_lsu_unit.sh [work_dir] [vivado_bin_dir] ["seed ..."]
 #

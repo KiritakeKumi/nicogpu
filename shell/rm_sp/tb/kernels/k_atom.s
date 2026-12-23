@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # k_atom -- uc (SYS) atomics through the M1 RM fabric bridge (ng_rsp_fab_l2 read-modify-write).
 # One warp (32 lanes).  CNT = u[12:13], OUT = u[14:15]:
 #   CNT[0] += lane (add.rtn, old -> OUT[lane])        CNT[1] = max(CNT[1], 7 * lane)

@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # unit test of the L0 I$ (ng_sp_icache) against a reference model (rtl/gpu/tb/tb_sp_icache.sv).
 #   rtl/gpu/tb/run_tb_sp_icache.sh [LINES:WAYS ...]      (default: 8:0 32:0 32:32 32:1 16:2 64:4)
 # Env: SIM=xsim|verilator (default xsim; Verilator: VERILATOR / VL_MAKEFLAGS as run_tb_sp_top.sh, on this Windows

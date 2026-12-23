@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu_fp_side.sv -- combinational "side" results of one f32 VALU lane.
 //
 // min/max/med3, sign injection, compares, fclass, round-to-integer

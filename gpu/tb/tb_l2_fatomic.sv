@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_l2_fatomic.sv -- FP32 atomics: (1) the AMO ALU against the model-
 // semantics reference vectors (sim/l2/gen_fatomic_vec.py: fadd/fmin/fmax,
 // bit-exact incl. NaN/-0/subnormal/overflow), (2) a subset of the same vectors

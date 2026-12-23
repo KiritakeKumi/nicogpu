@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_dma.sv -- bulk Copy engine on clk_l2: one COPY / FILL command from the CP (one clock-domain
 // handshake) becomes AXI bursts on the host (64-bit) and C3 (128-bit) masters
 //

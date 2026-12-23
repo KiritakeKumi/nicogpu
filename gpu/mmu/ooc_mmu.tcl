@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_mmu.tcl -- out-of-context synthesis for ng_mmu (VMID contexts + TLB + walker + fault latch).
 #
 #   vivado -mode batch -source rtl/gpu/mmu/ooc_mmu.tcl -tclargs <work_dir> [<rtl/gpu dir>] [<period ns>]

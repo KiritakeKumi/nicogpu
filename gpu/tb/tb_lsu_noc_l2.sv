@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_lsu_noc_l2.sv -- integration testbench:
 //   ng_l1d (small, to force evictions) -> ng_lsu_noc_adapter -> ng_noc_ep ->
 //   ng_noc_mesh (3x2, node 3 unused) -> 4 x (ng_noc_ep + ng_l2_slice (small

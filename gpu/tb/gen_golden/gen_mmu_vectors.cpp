@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // gen_mmu_vectors.cpp -- MMU TB vector generator.
 //
 // Drives the *functional model* (+ pt_builder.cpp) and dumps

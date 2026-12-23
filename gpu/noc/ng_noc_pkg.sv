@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_noc_pkg.sv -- NoC/L2 shared package: flit format, message classes,
 // AMO op encoding.  Single source of truth for the network contract between
 // requestors (cores, CP, copy engine -- future) and L2 slices.

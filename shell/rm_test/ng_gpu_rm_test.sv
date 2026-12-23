@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_gpu_rm_test.sv -- test reconfigurable module (rm_kind 0x8001).
 //
 // Same port list as every RM (ng_gpu_rm_ports.svh); a different RM variant

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_fp64_lane.sv -- one FP64 lane: binary64 fma / add / sub / mul, round-to-integral,
 // conversions, min/max, compare, classify, frexp, ldexp.
 //

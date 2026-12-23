@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_prim_icap.sv -- ng_prim_icap behavioral model and diagnostics knobs.
 //
 // Four model instances, each whose "silicon" wants a different pin word order

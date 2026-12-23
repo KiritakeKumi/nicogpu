@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # unit test of the SP fabric port with several requests in flight -- ng_rsp_fab_ts (clk_ts) + ng_rsp_fab_l2
 # (clk_l2, non-integer clock ratio) with the real engines, ng_rcp_axmux, ng_rsp_oparb, two random burst masters (DMA
 # stand-ins) and tb_rmt_slave;

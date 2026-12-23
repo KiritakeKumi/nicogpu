@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_l2_axi_mem_model.sv -- testbench infrastructure: simple AXI4 slave
 // memory standing in for a MIG.  Keyed by channel byte offset (the address a
 // slice drives per DFX); unread bytes read back a deterministic hash

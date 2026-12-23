@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the MMU testbenches with xsim.
 #   rtl/gpu/tb/run_tb_mmu.sh [vivado_bin_dir] [work_dir] ["seed ..."]
 # Defaults: C:/AMDDesignTools/2026.1/Vivado/bin, $TMPDIR/ng_tb_mmu, seed 1.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_pkg.sv -- CP subsystem constants (BAR0 CP page offsets, private
 // port map, work-distributor request).  Mirrors
 // `registers` (v0.2) and fw/cp/src/ngfw_ibex_port.h; tb_cp runs the real

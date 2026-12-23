@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # P0-11: run the ng_axi64_to_lite32 testbench with Vivado xsim.
 #   rtl/shell/tb/run_tb_lite.sh [vivado_bin_dir] [work_dir]
 # Defaults: Vivado from NICOGPU_VIVADO / C:/AMDDesignTools/2026.1/Vivado/bin (tb_lib.sh) and build/tb_lite (relative

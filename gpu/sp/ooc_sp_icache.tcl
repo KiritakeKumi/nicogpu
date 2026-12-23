@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_sp_icache.tcl -- out-of-context synthesis of the L0 I$ (ng_sp_icache) alone.
 #
 #   vivado.bat -mode batch -source <abs>/rtl/gpu/sp/ooc_sp_icache.tcl -tclargs <abs workdir> [LINES:WAYS ...]

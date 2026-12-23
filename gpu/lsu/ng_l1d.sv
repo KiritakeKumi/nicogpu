@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_l1d.sv -- per-half-core L1 data cache, write-through, non-coherent.
 //
 // Design-doc 4.x / ISA: "L1D write-through, no coherence guarantee; acquire /

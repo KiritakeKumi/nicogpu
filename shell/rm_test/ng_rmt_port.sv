@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_port.sv -- boundary stage of one AXI4 master port of the test RM.
 //
 // * every boundary output comes from a flip-flop (skids on AW/W/AR, the

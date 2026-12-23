@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_bscan_status.sv -- BSCAN USER1 shell status observation chain (P0-11).
 //
 // Replaces the old per-design observation chains (ddr_siclk_status etc.):

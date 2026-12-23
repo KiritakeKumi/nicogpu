@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rmt_bist.sv -- per-channel BIST engine of the test RM.
 //
 // Register word index (BAR0 0x8100 + 0x40*n + 4*idx; idx 16 = FIRST_EXP_HI at

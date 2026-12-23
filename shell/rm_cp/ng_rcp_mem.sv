@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_mem.sv -- memory side of the CP RM (MMU integration): CP memory port -> MMU / C3 / host, BAR2,
 // CP and the MMU walker sharing the C3 port.
 //

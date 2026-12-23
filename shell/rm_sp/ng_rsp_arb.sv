@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rsp_arb.sv -- clk_l2 arbiters of the M1 SP RM: two requesters (0 = CP, 1 = SP) share one resource.
 //
 //   ng_rsp_mmuarb   the ng_mmu translation client port (valid/ready request, valid/ready response, one translation in

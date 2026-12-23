@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_lsu_shmem.sv -- banked shared-memory array with bank-conflict serialisation.
 //
 // 32 banks x 32 bit (design doc: 64 KiB max per workgroup in the half-core's

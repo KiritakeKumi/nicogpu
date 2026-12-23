@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_icache.sv -- unit test of ng_sp_icache against a reference model.
 //
 // One requester (the scheduler's fetch port: one fetch at a time, random gaps), an MMU stub and a fabric stub with

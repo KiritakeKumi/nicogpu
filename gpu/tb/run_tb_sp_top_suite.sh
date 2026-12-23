@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # week-1 acceptance suite for ng_sp_top (one command):
 #   1. build the bundle exporter and export every kernel bundle
 #      (tools/dispatch_bundle/mkbundles.sh -> build/gpu/bundles/<name>), plus the ngcomp memory-model

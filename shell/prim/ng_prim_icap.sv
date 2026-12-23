@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_icap.sv -- configuration-port wrapper.
 //
 // Interface: one 32-bit configuration word per valid&ready, in bitstream word

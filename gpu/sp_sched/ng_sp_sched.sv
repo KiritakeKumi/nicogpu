@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_sp_sched.sv -- SP warp scheduler, first cut.
 //
 // One SP's fetch/issue front end: a warp slot table with the state machine of

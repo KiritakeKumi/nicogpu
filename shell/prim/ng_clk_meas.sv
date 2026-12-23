@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_clk_meas.sv -- reciprocal frequency meter for the shell CLK_FREQ_*
 // registers (DFX_BOUNDARY.md section 2.4).
 //

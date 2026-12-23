@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_noc_router.sv -- NoC v1 router: 5-port (Local/East/West/North/South)
 // wormhole router for a GW x GH 2D mesh, credit-based flow control, one
 // virtual channel per message class (NUM_VC=2: VC0=requests, VC1=responses).

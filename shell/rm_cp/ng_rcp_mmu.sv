@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_rcp_mmu.sv -- glue between ng_mmu (rtl/gpu/mmu) and the CP RM.
 //
 //   ng_rcp_mmurd   clk_l2: MMU page-table read port (rd_*/rsp_*) -> C3 engine requester 2.  A table read is a VMID-0

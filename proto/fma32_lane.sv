@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // fma32_lane.sv -- IEEE-754 binary32 fused multiply-add lane (P0 area/timing prototype)
 //
 //   r = a * b + c, single rounding, RNE only, subnormal inputs/outputs fully supported.

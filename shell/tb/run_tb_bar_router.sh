@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # P0-11: run the BAR router testbench with Vivado xsim.
 #   rtl/shell/tb/run_tb_bar_router.sh [vivado_bin_dir] [work_dir]
 # Expect NG_BAR_ROUTER_TB_PASS.  Use a fresh work_dir each time.

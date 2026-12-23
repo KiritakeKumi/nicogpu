@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_trap.sv -- trap detection and reporting:
 //   1. reserved length encoding (w0[1:0]=11): illegal-instruction trap with
 //      info = the raw word

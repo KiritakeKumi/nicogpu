@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_core_wd.sv -- core work distributor: fans one CP DISPATCH (ng_cp_pkg::wd_req_t, ng_cp_port wd_*) out to
 // the NSP SPs of an ng_core and merges their completions.
 //

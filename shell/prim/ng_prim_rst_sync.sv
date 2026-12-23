@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_rst_sync.sv -- reset synchronizer: asynchronous assertion,
 // synchronous deassertion after STAGES clocks.  Behavioral model.
 //

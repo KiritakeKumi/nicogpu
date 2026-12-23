@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_skid.sv -- full-throughput register slice (skid buffer) for one valid/ready channel, shared by the static
 // shell (boundary channels, clock-converter read sides) and the reconfigurable modules.  s_ready, m_valid and m_data
 // all come straight from flip-flops (usable on boundary pins, DFX_BOUNDARY.md 7); control flops are reset, data flops

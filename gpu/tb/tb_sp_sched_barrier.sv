@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_sp_sched_barrier.sv -- workgroup barrier rendezvous:
 //   1. two warps of one WG arrive together; release; both continue
 //   2. staggered arrival: bz u29 splits the warps onto paths of different

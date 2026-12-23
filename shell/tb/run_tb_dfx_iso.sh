@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # P0-10: run the DFX isolation testbench with Vivado xsim (was syn/dfx/run_tb.sh).
 #   rtl/shell/tb/run_tb_dfx_iso.sh [vivado_bin_dir] [work_dir]
 # Defaults: Vivado from NICOGPU_VIVADO / C:/AMDDesignTools/2026.1/Vivado/bin (tb_lib.sh) and build/tb_dfx_iso.

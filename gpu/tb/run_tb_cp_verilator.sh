@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run tb_cp under Verilator (--binary --timing), with either CPU socket:
 #   MODE=stub  behavioural DPI stub running the real firmware (host build, ucontext coroutines)
 #   MODE=ibex  real lowRISC Ibex running the riscv-linked firmware image (no DPI)

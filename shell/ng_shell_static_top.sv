@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_shell_static_top.sv -- skeleton of the static region around the DFX
 // boundary (DFX_BOUNDARY.md).  What is here:
 //   * RM clock buffers (gated, clk_core = clk_core2x / 2) and RM resets

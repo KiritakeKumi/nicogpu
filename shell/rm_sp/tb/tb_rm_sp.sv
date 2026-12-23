@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rm_sp.sv -- system test of the M1 SP RM (ng_gpu_rm of rm_sp = rm_cp + one SP) with the real Ibex firmware.
 //
 // Part 1 is tb_rm_cp.sv (/) unchanged except the identity (rm_kind 0x8003, CAPS 0x3B102011 since): every rm_cp

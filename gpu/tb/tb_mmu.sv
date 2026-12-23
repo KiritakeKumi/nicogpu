@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_mmu.sv -- MMU TB: ng_mmu (TLB + walker + registers + fault latch).
 //
 //  1) directed tests (reset state, TLB hit/miss + VMID isolation, per-VMID

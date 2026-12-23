@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_cp_port.sv -- CP private port: the Ibex data-bus slave.
 //
 // Decodes the Ibex LSU port into

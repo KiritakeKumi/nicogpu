@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_lsu_top.sv -- LSU core + L1D wired together.  The integration
 // view of one half-core's memory pipe: instruction issue / register-file ports
 // / MMU client on one side, the line-granular fabric port (to the L2 NoC

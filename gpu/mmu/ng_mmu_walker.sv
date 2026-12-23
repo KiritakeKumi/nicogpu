@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_mmu_walker.sv ---level page-table walker.
 //
 // One walk at a time.  Reads 64-bit entries from SYS (C3) through a simple

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu_mul.sv -- one lane's registered 32x32 multiplier.
 //
 // Signed/unsigned selectable per operand (33x33 signed multiply with the sign

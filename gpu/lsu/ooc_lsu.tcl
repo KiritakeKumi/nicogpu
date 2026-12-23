@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # ooc_lsu.tcl -- out-of-context synthesis for ng_lsu_top (LSU core + L1D + shared memory).
 #
 # Run (Vivado 2026.1, xcvu9p -2; see the synthesis addendum in):

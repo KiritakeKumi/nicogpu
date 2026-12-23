@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_axi64_to_lite32.sv -- AXI4 (64-bit) subordinate to AXI4-Lite (32-bit)
 // manager, burst-decomposing, single outstanding transaction (P0-11).
 //

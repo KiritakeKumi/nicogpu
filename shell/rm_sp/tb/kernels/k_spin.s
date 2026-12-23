@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # k_spin -- a long-running kernel for the reset-during-dispatch test (abort via WDIST_CTRL).
 # One warp (32 lanes).  A = u[10:11] (ro), OUT = u[14:15]: 6000 times
 #   acc += A[lane]; OUT[lane] = acc

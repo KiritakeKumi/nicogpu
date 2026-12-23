@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // tb_rcp_axmux.sv -- unit test of ng_rcp_axmux (2 masters -> 1 ID-less AXI slave).
 //
 // tb_axmux_core: two random masters (reads and writes, 1..64 beats, several transactions outstanding, random

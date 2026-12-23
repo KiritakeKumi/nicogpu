@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_valu_fp_pkg.sv -- f32 VALU building blocks.
 //
 // Micro-op codes of the floating-point VALU subset and the bit-level helpers

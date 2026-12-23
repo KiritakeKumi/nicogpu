@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_axi_cc.sv -- parameterized AXI4 asynchronous clock converter (P0-11).
 //
 // Seven of these sit in the static region (BAR0, BAR2, host, and the four

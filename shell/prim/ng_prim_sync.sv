@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // ng_prim_sync.sv -- multi-flop synchronizer for single bits or quasi-static
 // buses (each bit synchronized independently; callers must only use it for
 // Gray-coded or stable values).  Generic behavioral model; the FPGA flow adds

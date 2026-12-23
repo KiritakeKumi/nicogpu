@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial
+# Copyright (c) 2026 Kiritake Kumi
 # run the NoC testbenches (mesh all-to-all soak + L2 integration /
 # golden interleave mapping) with xsim.
 #   rtl/gpu/tb/run_tb_noc.sh [vivado_bin_dir] [work_dir] [sv_seed]
